@@ -2,9 +2,9 @@
 
 **[😊 &nbsp;&nbsp;Team Members](https://github.com/codestates/Keyplus/wiki/Team-Members)**
 
-**[🔍 &nbsp;&nbsp;Tech Stack](https://github.com/codestates/Keyplus/wiki/Tech-Stack)**
-
 **[🤙 &nbsp;&nbsp;Team Rules](https://github.com/codestates/Keyplus/wiki/Team-Rules)**
+
+**[🔍 &nbsp;&nbsp;Tech Stack](https://github.com/codestates/Keyplus/wiki/Tech-Stack)**
 
 **[✅ &nbsp;&nbsp;Requirements](https://github.com/codestates/Keyplus/wiki/Requirements)**
 
