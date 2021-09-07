@@ -2,6 +2,8 @@
 
 **[😊 &nbsp;&nbsp;Team Members](https://github.com/codestates/Keyplus/wiki/Team-Members)**
 
+**[🔍 &nbsp;&nbsp;Tech Stack](https://github.com/codestates/Keyplus/wiki/Tech-Stack)**
+
 **[🤙 &nbsp;&nbsp;Team Rules](https://github.com/codestates/Keyplus/wiki/Team-Rules)**
 
 **[✅ &nbsp;&nbsp;Requirements](https://github.com/codestates/Keyplus/wiki/Requirements)**
@@ -13,3 +15,5 @@
 **[💾 &nbsp;&nbsp;DB Schema](https://github.com/codestates/Keyplus/wiki/DB-Schema)**
 
 **[📑 &nbsp;&nbsp;API Document](https://github.com/codestates/Keyplus/wiki/API-Document)**
+
+**[🔨 &nbsp;&nbsp;Architecture](https://github.com/codestates/Keyplus/wiki/Architecture)**
