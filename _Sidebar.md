@@ -12,4 +12,4 @@
 
 **[💾 &nbsp;&nbsp;DB Schema](https://github.com/codestates/Keyplus/wiki/DB-Schema)**
 
-**[📑 &nbsp;&nbsp;API Document](https://github.com/codestates/Keyplus/wiki/API-Documents)**
+**[📑 &nbsp;&nbsp;API Document](https://github.com/codestates/Keyplus/wiki/API-Document)**
