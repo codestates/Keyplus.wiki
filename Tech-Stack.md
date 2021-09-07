@@ -1,5 +1,5 @@
 ### 🎨 &nbsp; Front-end
-`TypeScript` `React` `Redux` `Redux Toolkit` `Scss` `GreenSock` `axios`
+`TypeScript` `React` `Redux` `Redux Toolkit` `Scss` `axios`
 
 <br />
 
