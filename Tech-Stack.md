@@ -4,5 +4,5 @@
 <br />
 
 ### ⚙️ &nbsp; Back-end
-`Node.js` `Express.js` `JWT` `Bcrypt` `Nodemailer` 
+`Node.js` `Express.js` `Sequelize` `JWT` `Bcrypt` `Nodemailer` 
 
