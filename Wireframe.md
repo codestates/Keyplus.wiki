@@ -1,3 +1,6 @@
+### 랜딩 페이지
+![랜딩 페이지](https://media.discordapp.net/attachments/831481282185527349/885167966738604082/580ab72b26f77f97.png?width=498&height=959)
+<br /><br /><br />
 ### 설문조사 페이지
 ![설문조사 페이지](https://media.discordapp.net/attachments/831481282185527349/884839393330860032/9801eac585ca512b.png)
 <br /><br /><br />
