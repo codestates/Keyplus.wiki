@@ -1,1 +1,1 @@
-이미지 삽입
+![System Architecture](https://media.discordapp.net/attachments/871554528389005335/885330915600007259/Web_App_Reference_Architecture_V2_3.png?width=1790&height=1062)
