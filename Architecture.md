@@ -1,1 +1,1 @@
-![System Architecture](https://media.discordapp.net/attachments/871554528389005335/885330915600007259/Web_App_Reference_Architecture_V2_3.png?width=1790&height=1062)
+![System Architecture](https://media.discordapp.net/attachments/871554528389005335/885345261721894973/Web_App_Reference_Architecture_V2_5.png?width=1790&height=1062)
