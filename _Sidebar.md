@@ -16,5 +16,5 @@
 
 **[📑 &nbsp;&nbsp;API Document](https://github.com/codestates/Keyplus/wiki/API-Document)**
 
-**[🔨 &nbsp;&nbsp;Architecture](https://github.com/codestates/Keyplus/wiki/Architecture)**
+**[🔨 &nbsp;&nbsp;System Architecture](https://github.com/codestates/Keyplus/wiki/System-Architecture)**
 
