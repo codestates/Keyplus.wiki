@@ -4,6 +4,7 @@
 * **pm 03:00** 휴식 시간 (15분)
 * **pm 06:00** 저녁 시간 (2시간)
 * **pm 09:00** KPT 회고 작성, 코드 리뷰
+* **pm 10:00** Dev Log 작성, Error Handling Log 작성
 
 ### 🤗 Communication
 - 질문자에 대한 호응을 잘 해준다.
