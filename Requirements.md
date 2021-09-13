@@ -1,4 +1,4 @@
-### ⭐️ Bare-minimum
+### ✅ Bare-minimum
 #### 1. 로그인
  - OAuth 인증 로그인 (Google, Kakao, Naver)
  - 사이트 자체 로그인 (이메일 인증(nodemailer)해야 회원 가입 완료)
@@ -34,13 +34,13 @@
 
 <br />
 
-### ⭐️ Advanced
+### ✅ Advanced
 - 타건샵 위치 지도에 표시
 - 설문조사 결과 카카오톡 공유 기능
 
 <br />
 
-### ⭐️ Nightmare
+### ✅ Nightmare
 - admin 기능
   - 키보드 등록, 수정, 삭제
   - 리뷰 삭제
