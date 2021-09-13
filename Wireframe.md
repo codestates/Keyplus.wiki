@@ -1,3 +1,5 @@
+❗️ 모바일 페이지 추가해야 함❗️
+
 ### 랜딩 페이지
 ![랜딩 페이지](https://media.discordapp.net/attachments/831481282185527349/885167966738604082/580ab72b26f77f97.png?width=498&height=959)
 <br /><br /><br />
