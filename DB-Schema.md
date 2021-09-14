@@ -1,1 +1,1 @@
-![DB Schema](https://media.discordapp.net/attachments/831481282185527349/887032554757177404/Keyplus_DB_2.png)
+![DB Schema](https://media.discordapp.net/attachments/831481282185527349/887264105960988682/Keyplus_DB_3.png)
