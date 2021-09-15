@@ -23,8 +23,8 @@
 - Refactor: code
 
 ### <img src="https://media.discordapp.net/attachments/831481282185527349/884434717947076668/677806.png" width="25" height="25" /> Branch
-- feature/이슈번호-이름 (dev에 병합)
-- hotfix/이슈번호-이름 (main에 병합)
+- feature/name (dev에 병합)
+- hotfix/name (main에 병합)
 
 
 ### ✏️ 변수 이름
