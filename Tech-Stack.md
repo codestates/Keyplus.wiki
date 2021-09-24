@@ -1,5 +1,5 @@
 ### 🎨 &nbsp; Front-end
-`React` `Redux` `Redux Toolkit` `redux-persist` `SCSS` `axios`
+`React` `Redux` `Redux Toolkit` `redux-persist` `SCSS` `GSAP` `axios`
 
 <br />
 
