@@ -6,7 +6,7 @@ User API<br>
 Admin API<br>
 ![Admin API](https://media.discordapp.net/attachments/890243412207489126/890243672250138644/unknown.png)<br><br>
 Keyboard API<br>
-![Keyboard API](https://media.discordapp.net/attachments/890243412207489126/890243703191515177/unknown.png)<br><br>
+![Keyboard API](https://media.discordapp.net/attachments/880163201872961636/893361626592448533/2021-10-01_2.00.02.png)<br><br>
 Like API<br>
 ![Like API](https://media.discordapp.net/attachments/890243412207489126/890243731335311440/unknown.png)<br><br>
 Review API<br>
