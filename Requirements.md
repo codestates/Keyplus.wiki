@@ -41,6 +41,10 @@
 <br />
 
 ### ✅ Nightmare
-- admin 기능
-  - [ ] 키보드 등록, 수정, 삭제
-  - [ ] 리뷰 삭제
+- [ ] Admin 기능
+  - [x] Server
+    - [x] 키보드 등록, 수정, 삭제 API
+    - [x] 리뷰 삭제 API
+  - [ ] Client
+    - [ ] Admin 키보드 관리 화면
+    - [ ] Admin 리뷰 관리 화면
