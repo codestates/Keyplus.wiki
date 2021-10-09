@@ -57,7 +57,7 @@
 4. 배포
 
 </details>
-
+<br />
 </details>
 
 <details>
@@ -138,7 +138,7 @@
 3. 배포
 
 </details>
-
+<br />
 </details>
 
 <br />
@@ -216,10 +216,88 @@
 1. 타건샵 페이지
 
 </details>
-
+<br />
 </details>
 
 <details>
 <summary><b>팀원 백승문</b></summary>
 
+<br />
+
+**ROLE**
+
+`Team Member`
+
+**POSITION**
+
+`Back-end`
+
+**GITHUB**
+
+[`goodbsm2421`](https://github.com/goodbsm2421)
+
+**STACK**
+
+`Node.js` `Express.js` `MySQL` `Sequelize` `multer` `Bcrypt` `JWT` `Nodemailer`
+
+**WORKS**
+
+<details>
+<summary><b>admin API</b></summary>
+
+1. 키보드 추가 기능
+2. 키보드 수정 기능
+3. 키보드 삭제 기능
+
+</details>
+
+<details>
+<summary><b>users API</b></summary>
+
+1. 회원정보 조회 기능
+2. 회원정보 수정 기능
+3. 회원탈퇴 기능
+
+</details>
+
+<details>
+<summary><b>auth API</b></summary>
+
+1. 로그인 기능
+2. 로그아웃 기능
+3. 회원가입 기능
+4. 소셜 로그인 기능(구글, 카카오, 네이버)
+5. 이메일, 닉네임 중복 검사 기능
+
+</details>
+
+<details>
+<summary><b>nodemailer</b></summary>
+
+1. 회원가입시 인증번호 전송 기능
+
+</details>
+
+<details>
+<summary><b>multer</b></summary>
+
+1. 유저 프로필 이미지, 키보드 이미지, 리뷰작성 이미지, 비디오파일 업로드 기능
+
+</details>
+
+<details>
+<summary><b>JWT</b></summary>
+
+1. 토큰 검사 미들웨어
+2. 회원가입시 토큰 쿠키 전송
+
+</details>
+   
+<details>
+<summary><b>Bcrypt</b></summary>
+
+1. 회원가입시 비밀번호 해싱 기능
+
+</details>
+<br />
 </details>
