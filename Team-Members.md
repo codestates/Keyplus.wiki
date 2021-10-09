@@ -1,4 +1,5 @@
 ### FRONT-END
+
 <details>
 <summary><b>팀장 정선아</b></summary>
 
@@ -14,7 +15,7 @@
 
 **GITHUB**
 
-[seona-jung](https://github.com/seona-jung)
+[`seona-jung`](https://github.com/seona-jung)
 
 **STACK**
 
@@ -59,6 +60,7 @@
 
 </details>
 
+---
 
 <details>
 <summary><b>팀원 김민성</b></summary>
@@ -75,7 +77,7 @@
 
 **GITHUB**
 
-[chloemk](https://github.com/chloemk)
+[`chloemk`](https://github.com/chloemk)
 
 **STACK**
 
@@ -123,7 +125,7 @@
 </details>
 
 <details>
-<summary><b>문의하기 페이지</b></summary>
+<summary><b>기타</b></summary>
 
 1. Footer
 2. public / private route로 라우팅 작업
@@ -141,10 +143,14 @@
    
 </deatils> 
 
+---
+
 ### BACK-END
 
-### 팀원   박준호
+<details>
+<summary><b>팀원 박준호</b></summary>
 
+<br/>
 
 **ROLE**
 
@@ -156,7 +162,7 @@
 
 **GITHUB**
 
-`[do8972](https://github.com/do8972)`
+[`do8972`](https://github.com/do8972)
 
 **STACK**
 
@@ -184,6 +190,7 @@
 - **공동작업**
     1. 타건샵 페이지
     
+</details>
 
 ### 팀원   백승문
 
