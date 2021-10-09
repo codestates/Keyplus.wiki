@@ -1,9 +1,9 @@
-### FRONT-END
+### :art: FRONT-END
 
 <details>
 <summary><b>팀장 정선아</b></summary>
 
-<br/>
+<br />
 
 **ROLE**
 
@@ -60,12 +60,10 @@
 
 </details>
 
----
-
 <details>
 <summary><b>팀원 김민성</b></summary>
 
-<br/>
+<br />
 
 **ROLE**
 
@@ -140,17 +138,17 @@
 3. 배포
 
 </details>
-   
-</deatils> 
 
----
+</details>
 
-### BACK-END
+<br />
+
+### :gear: BACK-END
 
 <details>
 <summary><b>팀원 박준호</b></summary>
 
-<br/>
+<br />
 
 **ROLE**
 
@@ -170,68 +168,58 @@
 
 **WORKS**
 
-- **keyboard API**
-    1. 모든 키보드 조회 기능
-    2. 키보드 필터 기능
-    3. 키보드 정보 조회 기능
-- **review API**
-    1. 리뷰 추가 기능
-    2. 리뷰 수정 기능
-    3. 리뷰 삭제 기능
-    4. 유저 리뷰 조회 기능
-- **likes API**
-    1. 유저 좋아요 조회 기능
-    2. 좋아요 추가 기능
-    3. 좋아요 삭제 기능
-- **shops API**
-    1. 타건샵 리스트 조회 기능
-- **inquires API**
-    1. 문의 남기기 기능
-- **공동작업**
-    1. 타건샵 페이지
-    
+<details>
+<summary><b>keyboard API</b></summary>
+
+1. 모든 키보드 조회 기능
+2. 키보드 필터 기능
+3. 키보드 정보 조회 기능
+
 </details>
 
-### 팀원   백승문
+<details>
+<summary><b>review API</b></summary>
 
-**ROLE**
+1. 리뷰 추가 기능
+2. 리뷰 수정 기능
+3. 리뷰 삭제 기능
+4. 유저 리뷰 조회 기능
 
-`Team Member`
+</details>
 
-**POSITION**
+<details>
+<summary><b>likes API</b></summary>
 
-`Back-end`
+1. 유저 좋아요 조회 기능
+2. 좋아요 추가 기능
+3. 좋아요 삭제 기능
 
-**GITHUB**
+</details>
 
-[`goodbsm2421`](https://github.com/goodbsm2421)
+<details>
+<summary><b>shops API</b></summary>
 
-**STACK**
+1. 타건샵 리스트 조회 기능
 
-`Node.js` `Express.js` `MySQL` `Sequelize` `multer` `Bcrypt` `JWT` `Nodemailer`
+</details>
 
-**WORKS**
+<details>
+<summary><b>inquires API</b></summary>
 
-- **admin API**
-    1. 키보드 추가 기능
-    2. 키보드 수정 기능
-    3. 키보드 삭제 기능
-- **users API**
-    1. 회원정보 조회 기능
-    2. 회원정보 수정 기능
-    3. 회원탈퇴 기능
-- **auth API**
-    1. 로그인 기능
-    2. 로그아웃 기능
-    3. 회원가입 기능
-    4. 소셜 로그인 기능(구글, 카카오, 네이버)
-    5. 이메일, 닉네임 중복 검사 기능
-- **nodemailer**
-    1. 회원가입시 인증번호 전송 기능
-- **multer**
-    1. 유저 프로필 이미지, 키보드 이미지, 리뷰작성 이미지, 비디오파일 업로드 기능
-- **JWT**
-    1. 토큰 검사 미들웨어
-    2. 회원가입시 토큰 쿠키 전송
-- **Bcrypt**
-    1. 회원가입시 비밀번호 해싱 기능
+1. 문의 남기기 기능
+
+</details>
+
+<details>
+<summary><b>공동 작업</b></summary>
+
+1. 타건샵 페이지
+
+</details>
+
+</details>
+
+<details>
+<summary><b>팀원 백승문</b></summary>
+
+</details>
