@@ -1,27 +1,193 @@
-### 🎨 &nbsp; Front-end
-<details>
-  <summary><a href="https://github.com/chloemk">김민성</a></summary>
+### 팀장 정선아
 
-</details>
+**ROLE**
 
-<details>
-  <summary><a href="https://github.com/seona-jung">정선아</a></summary>
+`Team Leader`
 
-- 팀장
+**POSITION**
 
-</details>
+`Front-end`
 
-<br />
+**GITHUB**
 
-### ⚙️ &nbsp; Back-end
-<details>
-  <summary><a href="https://github.com/do8972)">박준호</a></summary>
+`[seona-jung](https://github.com/seona-jung)`
 
-</details>
+**STACK**
 
-<details>
-  <summary><a href="https://github.com/goodbsm2421)">백승문</a></summary>
+`JavaScript` `React` `Redux Toolkit` `redux-persist` `SCSS`
 
-</details>
+**WORKS**
+
+- **키보드 페이지**
+    1. 키보드 필터링 기능
+    2. 키보드 정렬 기능
+    3. 디자인 및 CSS
+- **키보드 디테일 페이지**
+    1. 좋아요 기능
+    2. 리뷰 기능
+    3. 디자인 및 CSS
+- **기타**
+    1. 카카오톡 공유 기능
+    2. Header
+- **공동 작업**
+    1. 설문조사 기반 키보드 추천 기능
+    2. 타건샵 페이지
+    3. 입문 페이지
+    4. 배포
 
 
+### 팀원   김민성
+
+**ROLE**
+
+`Team Member`
+
+**POSITION**
+
+`Front-end`
+
+**GITHUB**
+
+`[chloemk](https://github.com/chloemk)`
+
+**STACK**
+
+`JavaScript` `React` `Redux-Toolkit` `redux-persist` `SCSS`
+
+**WORKS**
+
+- **로그인 페이지**
+    
+    로그인 기능
+    
+    소셜 로그인 기능(구글, 카카오, 네이버)
+    
+    반응형 디자인 및 CSS
+    
+- **회원가입 페이지**
+    
+    회원가입시 인증번호 전송 및 확인 기능
+    
+    회원가입시 닉네임 중복 검사 기능
+    
+    프로필 사진 등록 기능
+    
+    반응형 디자인 및 CSS
+    
+- **마이페이지**
+    
+    회원정보 조회 기능
+    
+    프로필 사진 수정 기능
+    
+    닉네임 중복 검사 기능
+    
+    회원탈퇴 기능
+    
+    작성한 리뷰와 좋아요한 키보드 조회 기능
+    
+    반응형 디자인 및 CSS
+    
+- **문의하기 페이지**
+    
+    문의 폼 제출 시 개발자에게 이메일 보내지는 기능
+    
+    반응형 디자인 및 CSS
+    
+- **기타**
+    
+    Footer
+    
+    public / private route로 라우팅 작업
+    
+- **공동작업**
+    1. 설문조사 기반 키보드 추천 기능
+    2. 입문 페이지
+    3. 배포
+
+
+### 팀원   박준호
+
+
+**ROLE**
+
+`Team Member`
+
+**POSITION**
+
+`Back-end`
+
+**GITHUB**
+
+`[do8972](https://github.com/do8972)`
+
+**STACK**
+
+`Node.js` `Express.js` `MySQL` `Sequelize`  `multer` `Nodemailer` `JavaScript` `React`
+
+**WORKS**
+
+- **keyboard API**
+    1. 모든 키보드 조회 기능
+    2. 키보드 필터 기능
+    3. 키보드 정보 조회 기능
+- **review API**
+    1. 리뷰 추가 기능
+    2. 리뷰 수정 기능
+    3. 리뷰 삭제 기능
+    4. 유저 리뷰 조회 기능
+- **likes API**
+    1. 유저 좋아요 조회 기능
+    2. 좋아요 추가 기능
+    3. 좋아요 삭제 기능
+- **shops API**
+    1. 타건샵 리스트 조회 기능
+- **inquires API**
+    1. 문의 남기기 기능
+- **공동작업**
+    1. 타건샵 페이지
+    
+
+### 팀원   백승문
+
+**ROLE**
+
+`Team Member`
+
+**POSITION**
+
+`Back-end`
+
+**GITHUB**
+
+[`goodbsm2421`](https://github.com/goodbsm2421)
+
+**STACK**
+
+`Node.js` `Express.js` `MySQL` `Sequelize` `multer` `Bcrypt` `JWT` `Nodemailer`
+
+**WORKS**
+
+- **admin API**
+    1. 키보드 추가 기능
+    2. 키보드 수정 기능
+    3. 키보드 삭제 기능
+- **users API**
+    1. 회원정보 조회 기능
+    2. 회원정보 수정 기능
+    3. 회원탈퇴 기능
+- **auth API**
+    1. 로그인 기능
+    2. 로그아웃 기능
+    3. 회원가입 기능
+    4. 소셜 로그인 기능(구글, 카카오, 네이버)
+    5. 이메일, 닉네임 중복 검사 기능
+- **nodemailer**
+    1. 회원가입시 인증번호 전송 기능
+- **multer**
+    1. 유저 프로필 이미지, 키보드 이미지, 리뷰작성 이미지, 비디오파일 업로드 기능
+- **JWT**
+    1. 토큰 검사 미들웨어
+    2. 회원가입시 토큰 쿠키 전송
+- **Bcrypt**
+    1. 회원가입시 비밀번호 해싱 기능
