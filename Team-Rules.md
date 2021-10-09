@@ -65,7 +65,7 @@
   "plugins": ["prettier"],
   "extends": ["eslint:recommended", "plugin:prettier/recommended"],
   "parserOptions": {
-    "ecmaVersion": 2017,
+    "ecmaVersion": 2020,
     "sourceType": "script",
     "ecmaFeatures": {
       "jsx": false
@@ -77,10 +77,8 @@
     "es6": true
   },
   "ignorePatterns": ["node_modules/"],
-  "parser": "babel-parser"
+  "parser": "babel-parser, @babel/eslint-parser"
 }
-
-
 ```
 </details>
 
