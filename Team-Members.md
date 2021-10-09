@@ -60,9 +60,6 @@
 </details>
 
 
-***
-
-
 <details>
 <summary><b>팀원 김민성</b></summary>
 
@@ -94,75 +91,55 @@
 3. 반응형 디자인 및 CSS
 
 </details>
-
+    
 <details>
-<summary><b>키보드 디테일 페이지</b></summary>
+<summary><b>회원가입 페이지</b></summary>
 
-1. 좋아요 기능
-2. 리뷰 기능
-3. 디자인 및 CSS
+1. 회원가입시 인증번호 전송 및 확인 기능
+2. 회원가입시 닉네임 중복 검사 기능
+3. 프로필 사진 등록 기능
+4. 반응형 디자인 및 CSS
 
 </details>
 
 <details>
-<summary><b>키보드 디테일 페이지</b></summary>
+<summary><b>마이페이지</b></summary>
 
-1. 카카오톡 공유 기능
-2. Header
+1. 회원정보 조회 기능
+2. 프로필 사진 수정 기능
+3. 닉네임 중복 검사 기능
+4. 회원 탈퇴 기능
+5. 작성한 리뷰와 좋아요한 키보드 조회 기능
+6. 반응형 디자인 및 CSS
+
+</details>
+    
+<details>
+<summary><b>문의하기 페이지</b></summary>
+
+1. 문의 폼 제출 시 개발자에게 이메일 보내지는 기능
+2. 반응형 디자인 및 CSS
 
 </details>
 
 <details>
-<summary><b>기타</b></summary>
+<summary><b>문의하기 페이지</b></summary>
 
-1. 카카오톡 공유 기능
-2. Header
+1. Footer
+2. public / private route로 라우팅 작업
 
 </details>
 
 <details>
-<summary><b>공동 작업</b></summary>
+<summary><b>공동작업</b></summary>
 
 1. 설문조사 기반 키보드 추천 기능
-2. 타건샵 페이지
-3. 입문 페이지
-4. 배포
+2. 입문 페이지
+3. 배포
 
 </details>
-
-    
-
-    
-- **마이페이지**
-    
-    회원정보 조회 기능
-    
-    프로필 사진 수정 기능
-    
-    닉네임 중복 검사 기능
-    
-    회원탈퇴 기능
-    
-    작성한 리뷰와 좋아요한 키보드 조회 기능
-    
-    반응형 디자인 및 CSS
-    
-- **문의하기 페이지**
-    
-    문의 폼 제출 시 개발자에게 이메일 보내지는 기능
-    
-    반응형 디자인 및 CSS
-    
-- **기타**
-    
-    Footer
-    
-    public / private route로 라우팅 작업
-    
-- **공동작업**
-    1. 설문조사 기반 키보드 추천 기능
-    2. 입문 페이지
-    3. 배포
+   
+</deatils> 
 
 ### BACK-END
 
