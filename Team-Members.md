@@ -131,7 +131,7 @@
 </details>
 
 <details>
-<summary><b>공동작업</b></summary>
+<summary><b>공동 작업</b></summary>
 
 1. 설문조사 기반 키보드 추천 기능
 2. 입문 페이지
