@@ -1,4 +1,8 @@
-### 팀장 정선아
+### FRONT-END
+<details>
+<summary><b>팀장 정선아</b></summary>
+
+<br/>
 
 **ROLE**
 
@@ -10,33 +14,59 @@
 
 **GITHUB**
 
-`[seona-jung](https://github.com/seona-jung)`
+[seona-jung](https://github.com/seona-jung)
 
 **STACK**
 
 `JavaScript` `React` `Redux Toolkit` `redux-persist` `SCSS`
 
 **WORKS**
+<details>
+<summary><b>키보드 페이지</b></summary>
 
-- **키보드 페이지**
-    1. 키보드 필터링 기능
-    2. 키보드 정렬 기능
-    3. 디자인 및 CSS
-- **키보드 디테일 페이지**
-    1. 좋아요 기능
-    2. 리뷰 기능
-    3. 디자인 및 CSS
-- **기타**
-    1. 카카오톡 공유 기능
-    2. Header
-- **공동 작업**
-    1. 설문조사 기반 키보드 추천 기능
-    2. 타건샵 페이지
-    3. 입문 페이지
-    4. 배포
+1. 키보드 필터링 기능
+2. 키보드 정렬 기능
+3. 디자인 및 CSS
+
+</details>
+
+<details>
+<summary><b>키보드 디테일 페이지</b></summary>
+
+1. 좋아요 기능
+2. 리뷰 기능
+3. 디자인 및 CSS
+
+</details>
+
+<details>
+<summary><b>기타</b></summary>
+
+1. 카카오톡 공유 기능
+2. Header
+
+</details>
+
+<details>
+<summary><b>공동 작업</b></summary>
+
+1. 설문조사 기반 키보드 추천 기능
+2. 타건샵 페이지
+3. 입문 페이지
+4. 배포
+
+</details>
+
+</details>
 
 
-### 팀원   김민성
+***
+
+
+<details>
+<summary><b>팀원 김민성</b></summary>
+
+<br/>
 
 **ROLE**
 
@@ -48,7 +78,7 @@
 
 **GITHUB**
 
-`[chloemk](https://github.com/chloemk)`
+[chloemk](https://github.com/chloemk)
 
 **STACK**
 
@@ -56,23 +86,52 @@
 
 **WORKS**
 
-- **로그인 페이지**
+<details>
+<summary><b>로그인 페이지</b></summary>
+
+1. 로그인 기능
+2. 소셜 로그인 기능(구글, 카카오, 네이버)
+3. 반응형 디자인 및 CSS
+
+</details>
+
+<details>
+<summary><b>키보드 디테일 페이지</b></summary>
+
+1. 좋아요 기능
+2. 리뷰 기능
+3. 디자인 및 CSS
+
+</details>
+
+<details>
+<summary><b>키보드 디테일 페이지</b></summary>
+
+1. 카카오톡 공유 기능
+2. Header
+
+</details>
+
+<details>
+<summary><b>기타</b></summary>
+
+1. 카카오톡 공유 기능
+2. Header
+
+</details>
+
+<details>
+<summary><b>공동 작업</b></summary>
+
+1. 설문조사 기반 키보드 추천 기능
+2. 타건샵 페이지
+3. 입문 페이지
+4. 배포
+
+</details>
+
     
-    로그인 기능
-    
-    소셜 로그인 기능(구글, 카카오, 네이버)
-    
-    반응형 디자인 및 CSS
-    
-- **회원가입 페이지**
-    
-    회원가입시 인증번호 전송 및 확인 기능
-    
-    회원가입시 닉네임 중복 검사 기능
-    
-    프로필 사진 등록 기능
-    
-    반응형 디자인 및 CSS
+
     
 - **마이페이지**
     
@@ -105,6 +164,7 @@
     2. 입문 페이지
     3. 배포
 
+### BACK-END
 
 ### 팀원   박준호
 
