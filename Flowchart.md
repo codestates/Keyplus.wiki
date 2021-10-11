@@ -1,6 +1,6 @@
 ## Client
-![Client Flowchart](https://media.discordapp.net/attachments/871554528389005335/884722844230103040/Keyplus_-_Client.jpg)
+![Client Flowchart](https://media.discordapp.net/attachments/831481282185527349/896309555787604018/Keyplus_-_Client.jpg)
 
 
 ## Server
-![Server Flowchart](https://media.discordapp.net/attachments/831481282185527349/884725584457003028/Keyplus_-_Server_2.jpg)
+![Server Flowchart](https://media.discordapp.net/attachments/831481282185527349/896309563018608640/Keyplus_-_Server.jpg)
